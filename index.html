@@ -1,9 +1,9 @@
 <!DOCTYPE html>
-<html lang="es">
+<html lang="en">
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Constella — Tu mente no avisa</title>
+<title>Constella — Every great thought deserves to survive</title>
 <style>
 @import url('https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,700;1,400;1,700&family=Syne:wght@300;400;500&display=swap');
 
@@ -595,7 +595,7 @@ footer {
     <span class="nav-logo-star">✦</span>
     <span class="nav-logo-text">CONSTELLA</span>
   </a>
-  <a href="#waitlist" class="nav-cta">Acceso anticipado</a>
+  <a href="#waitlist" class="nav-cta">Early Access</a>
 </nav>
 
 <!-- HERO -->
@@ -603,27 +603,27 @@ footer {
   <div class="orb" style="width:600px;height:600px;background:rgba(155,89,247,0.06);top:-200px;left:-100px;--od:18s;--dx:40px;--dy:30px;--ds:1.1"></div>
   <div class="orb" style="width:400px;height:400px;background:rgba(240,89,176,0.05);bottom:-100px;right:-80px;--od:22s;--dx:-30px;--dy:-20px"></div>
 
-  <p class="hero-eyebrow">Para mentes que no paran</p>
+  <p class="hero-eyebrow">For minds that never stop</p>
 
   <h1 class="hero-title">
-    Tu mente<br>
-    no <em>avisa.</em>
+    Every great thought<br>
+    deserves to <em>survive.</em>
   </h1>
 
   <p class="hero-sub">
-    Una idea en el súper. Una emoción en el coche. Una conexión a las 2am. Constella siempre está lista — para que nada se pierda nunca más.
+    Don't lose your mind. An idea at the grocery store. An emotion in the car. A connection at 2am. Constella is always ready — your whole world, in one universe.
   </p>
 
   <p class="hero-pain">
-    "Lo grabé en ChatGPT y se perdió entre mil chats."
+    "I recorded it in ChatGPT and it got lost among thousands of chats."
   </p>
 
   <div class="hero-form">
-    <input type="email" class="hero-input" placeholder="tu@email.com" id="hero-email">
-    <button class="hero-btn" onclick="submitWaitlist('hero-email', 'hero-success')">Quiero acceso</button>
+    <input type="email" class="hero-input" placeholder="your@email.com" id="hero-email">
+    <button class="hero-btn" onclick="openTally()">Get early access</button>
   </div>
-  <p class="success-msg" id="hero-success">✦ Ya estás dentro. Te avisamos pronto.</p>
-  <p class="hero-social" style="margin-top:16px"><strong>127 personas</strong> ya en lista de espera</p>
+  <p class="success-msg" id="hero-success">✦ You're in. We'll reach out soon.</p>
+  <p class="hero-social" style="margin-top:16px"><strong>127 people</strong> already on the waitlist</p>
 </section>
 
 <!-- CANVAS PREVIEW -->
@@ -633,7 +633,7 @@ footer {
       <div class="dot" style="background:#ff5f57"></div>
       <div class="dot" style="background:#febc2e"></div>
       <div class="dot" style="background:#28c840"></div>
-      <span style="font-size:11px;color:rgba(255,255,255,0.2);margin-left:12px;font-family:'Syne',sans-serif">constella.app — Mi Universo</span>
+      <span style="font-size:11px;color:rgba(255,255,255,0.2);margin-left:12px;font-family:'Syne',sans-serif">constella.app — My Universe</span>
     </div>
 
     <!-- SVG connections -->
@@ -702,9 +702,9 @@ footer {
     <!-- AI chat preview inside main bubble -->
     <div style="position:absolute;left:490px;top:260px;width:180px;background:rgba(8,6,15,0.9);border:1px solid rgba(155,89,247,0.3);border-radius:12px;padding:10px;font-size:9px;font-family:'Syne',sans-serif;line-height:1.6;backdrop-filter:blur(10px)">
       <div style="color:rgba(155,89,247,0.7);letter-spacing:1px;margin-bottom:6px">✦ AI · Constella</div>
-      <div style="color:rgba(240,234,250,0.5);margin-bottom:6px">"¿Por qué siento que necesito todo bajo control?"</div>
-      <div style="color:rgba(240,234,250,0.8)">"Hay un patrón aquí — aparece 3 veces en tus nodos de relaciones..."</div>
-      <div style="color:rgba(155,89,247,0.5);margin-top:6px">¿Crear nodo con este insight? ✦</div>
+      <div style="color:rgba(240,234,250,0.5);margin-bottom:6px">"Why do I feel like I need everything under control?"</div>
+      <div style="color:rgba(240,234,250,0.8)">"There's a pattern here — it shows up 3 times in your relationship nodes..."</div>
+      <div style="color:rgba(155,89,247,0.5);margin-top:6px">Create a node with this insight? ✦</div>
     </div>
   </div>
 </section>
@@ -712,22 +712,22 @@ footer {
 <!-- PAIN -->
 <section id="pain">
   <h2 class="pain-title reveal">
-    Las ideas más importantes<br>
-    de tu vida se están<br>
-    <em>perdiendo ahora mismo.</em>
+    The most important ideas<br>
+    of your life are being<br>
+    <em>lost right now.</em>
   </h2>
   <div class="pain-cards">
     <div class="pain-card reveal" style="--grad:linear-gradient(135deg,#f059b0,#9b59f7)">
       <div class="pain-card-icon">💬</div>
-      <p class="pain-card-text">"Lo grabé en ChatGPT y se perdió entre mil chats. Ya valió todo."</p>
+      <p class="pain-card-text">"I recorded it in ChatGPT and it got lost among thousands of chats. Gone forever."</p>
     </div>
     <div class="pain-card reveal" style="--grad:linear-gradient(135deg,#9b59f7,#50d4c0)">
       <div class="pain-card-icon">📱</div>
-      <p class="pain-card-text">"Tengo ideas en Notion, emociones en notas, proyectos en otra app. Todo desconectado."</p>
+      <p class="pain-card-text">"I have ideas in Notion, emotions in Notes, projects in another app. Everything disconnected."</p>
     </div>
     <div class="pain-card reveal" style="--grad:linear-gradient(135deg,#f0c050,#f059b0)">
       <div class="pain-card-icon">🌀</div>
-      <p class="pain-card-text">"Soy mala para seguir listas. Necesito ver el panorama completo antes de poder moverme."</p>
+      <p class="pain-card-text">"I'm bad at following lists. I need to see the full picture before I can move."</p>
     </div>
   </div>
 </section>
@@ -735,32 +735,32 @@ footer {
 <!-- FEATURES -->
 <section id="features">
   <div class="features-inner">
-    <p class="section-label reveal">Lo que hace Constella</p>
-    <h2 class="section-title reveal">Todo tu mundo,<br><em>conectado y visible.</em></h2>
+    <p class="section-label reveal">What Constella does</p>
+    <h2 class="section-title reveal">Your whole world,<br><em>connected and visible.</em></h2>
 
     <div class="features-grid">
       <div class="feat large reveal">
         <div class="feat-num">01</div>
         <div class="feat-icon">🌌</div>
-        <h3 class="feat-title">Canvas Infinito Glassmorphism</h3>
-        <p class="feat-desc">Burbujas cristalinas que flotan en un espacio sin límites. No sticky notes planas — objetos con profundidad, luz y color. Arrastra, conecta, haz zoom. Tu universo mental visible de un vistazo.</p>
-        <span class="feat-tag">Canvas infinito · Zoom libre · Hilos de conexión</span>
+        <h3 class="feat-title">Infinite Glassmorphism Canvas</h3>
+        <p class="feat-desc">Crystalline bubbles floating in a limitless space. Not flat sticky notes — objects with depth, light and color. Drag, connect, zoom. Your mental universe visible at a glance.</p>
+        <span class="feat-tag">Infinite canvas · Free zoom · Connection threads</span>
       </div>
 
       <div class="feat reveal">
         <div class="feat-num">02</div>
         <div class="feat-icon">✦</div>
-        <h3 class="feat-title">AI Dentro de Cada Burbuja</h3>
-        <p class="feat-desc">Cada nodo tiene su propio chat con AI. No un asistente global — uno que conoce el contexto exacto de esa idea. Te hace preguntas. Detecta patrones. Crea nodos nuevos cuando encuentra algo importante.</p>
-        <span class="feat-tag rose">Solo en Constella</span>
+        <h3 class="feat-title">AI Inside Every Bubble</h3>
+        <p class="feat-desc">Each node has its own AI chat. Not a global assistant — one that knows the exact context of that idea. It asks you questions. Detects patterns. Creates new nodes when it finds something important.</p>
+        <span class="feat-tag rose">Only in Constella</span>
       </div>
 
       <div class="feat reveal">
         <div class="feat-num">03</div>
         <div class="feat-icon">🎙️</div>
-        <h3 class="feat-title">Captura en Segundos</h3>
-        <p class="feat-desc">Voz, texto o foto. Abres, capturas, cierras. En menos de 10 segundos está guardado en tu universo. Lo organizas después. Primero capturas — nunca más pierdas una idea por no tener tiempo.</p>
-        <span class="feat-tag gold">Transcripción automática</span>
+        <h3 class="feat-title">Capture in Seconds</h3>
+        <p class="feat-desc">Voice, text or photo. Open, capture, close. In less than 10 seconds it's saved in your universe. Organize later. Capture first — never lose an idea again because you didn't have time.</p>
+        <span class="feat-tag gold">Auto transcription</span>
       </div>
     </div>
   </div>
@@ -769,36 +769,36 @@ footer {
 <!-- HOW IT WORKS -->
 <section id="how">
   <div class="how-inner">
-    <p class="section-label reveal">Cómo funciona</p>
-    <h2 class="section-title reveal">De un pensamiento<br><em>a un universo.</em></h2>
+    <p class="section-label reveal">How it works</p>
+    <h2 class="section-title reveal">From a thought<br><em>to a universe.</em></h2>
 
     <div class="steps">
       <div class="step">
         <div class="step-num">01</div>
         <div class="step-content">
-          <h3 class="step-title">Algo pasa — capturas</h3>
-          <p class="step-desc">Una emoción, una idea, una conexión. Lo grabas en voz, lo escribes, tomas una foto. En segundos está en tu Constella. Sin perder el momento.</p>
+          <h3 class="step-title">Something happens — you capture it</h3>
+          <p class="step-desc">An emotion, an idea, a connection. You record it by voice, write it, take a photo. In seconds it's in your Constella. Without losing the moment.</p>
         </div>
       </div>
       <div class="step">
         <div class="step-num">02</div>
         <div class="step-content">
-          <h3 class="step-title">La burbuja vive en tu canvas</h3>
-          <p class="step-desc">Cada captura se convierte en una burbuja flotante. La colocas donde quieras. La conectas con lo que quieras. El canvas es infinito — nunca te quedas sin espacio.</p>
+          <h3 class="step-title">The bubble lives in your canvas</h3>
+          <p class="step-desc">Each capture becomes a floating bubble. Place it wherever you want. Connect it to whatever you want. The canvas is infinite — you never run out of space.</p>
         </div>
       </div>
       <div class="step">
         <div class="step-num">03</div>
         <div class="step-content">
-          <h3 class="step-title">Entras y desglosás con AI</h3>
-          <p class="step-desc">Cuando quieres profundizar, abres la burbuja. Hay un chat ahí adentro. La AI te hace preguntas, detecta patrones entre tus nodos, y te ayuda a convertir experiencias en aprendizajes.</p>
+          <h3 class="step-title">Go deep with AI</h3>
+          <p class="step-desc">When you want to dive deeper, open the bubble. There's a chat inside. The AI asks questions, detects patterns across your nodes, and helps you turn experiences into insights.</p>
         </div>
       </div>
       <div class="step">
         <div class="step-num">04</div>
         <div class="step-content">
-          <h3 class="step-title">Tu universo se expande</h3>
-          <p class="step-desc">Con el tiempo, Constella empieza a mostrarte conexiones que tú no veías. Un día pensaste en rojo. Otro en fruta. Constella te dice: "¿y una fresa?"</p>
+          <h3 class="step-title">Your universe expands</h3>
+          <p class="step-desc">Over time, Constella starts showing you connections you couldn't see. One day you thought about red. Another about fruit. Constella says: "what about a strawberry?"</p>
         </div>
       </div>
     </div>
@@ -808,26 +808,26 @@ footer {
 <!-- VS -->
 <section id="vs">
   <div class="vs-inner">
-    <p class="section-label reveal">Por qué Constella</p>
-    <h2 class="section-title reveal">No es lo que ya <em>existe.</em></h2>
+    <p class="section-label reveal">Why Constella</p>
+    <h2 class="section-title reveal">Not what already <em>exists.</em></h2>
     <div class="vs-grid reveal">
       <div class="vs-col them">
-        <div class="vs-col-title">Las apps actuales</div>
-        <div class="vs-item"><div class="vs-check no">✕</div>Chats que se pierden entre miles</div>
-        <div class="vs-item"><div class="vs-check no">✕</div>Listas que nunca sigues</div>
-        <div class="vs-item"><div class="vs-check no">✕</div>Ideas en 5 apps diferentes</div>
-        <div class="vs-item"><div class="vs-check no">✕</div>AI que no conoce tu contexto</div>
-        <div class="vs-item"><div class="vs-check no">✕</div>Sin dimensión emocional</div>
-        <div class="vs-item"><div class="vs-check no">✕</div>Frío, técnico, sin alma</div>
+        <div class="vs-col-title">Current apps</div>
+        <div class="vs-item"><div class="vs-check no">✕</div>Chats lost among thousands</div>
+        <div class="vs-item"><div class="vs-check no">✕</div>Lists you never follow</div>
+        <div class="vs-item"><div class="vs-check no">✕</div>Ideas spread across 5 apps</div>
+        <div class="vs-item"><div class="vs-check no">✕</div>AI that doesn't know your context</div>
+        <div class="vs-item"><div class="vs-check no">✕</div>No emotional dimension</div>
+        <div class="vs-item"><div class="vs-check no">✕</div>Cold, technical, soulless</div>
       </div>
       <div class="vs-col us">
         <div class="vs-col-title">✦ Constella</div>
-        <div class="vs-item"><div class="vs-check yes">✦</div>Un universo que recuerda todo</div>
-        <div class="vs-item"><div class="vs-check yes">✦</div>Canvas visual — ves el panorama</div>
-        <div class="vs-item"><div class="vs-check yes">✦</div>Todo conectado en un solo lugar</div>
-        <div class="vs-item"><div class="vs-check yes">✦</div>AI que conoce cada burbuja</div>
-        <div class="vs-item"><div class="vs-check yes">✦</div>Emociones, ideas y proyectos juntos</div>
-        <div class="vs-item"><div class="vs-check yes">✦</div>Tan hermosa que quieres abrirla</div>
+        <div class="vs-item"><div class="vs-check yes">✦</div>A universe that remembers everything</div>
+        <div class="vs-item"><div class="vs-check yes">✦</div>Visual canvas — see the full picture</div>
+        <div class="vs-item"><div class="vs-check yes">✦</div>Everything connected in one place</div>
+        <div class="vs-item"><div class="vs-check yes">✦</div>AI that knows each bubble</div>
+        <div class="vs-item"><div class="vs-check yes">✦</div>Emotions, ideas and projects together</div>
+        <div class="vs-item"><div class="vs-check yes">✦</div>So beautiful you want to open it</div>
       </div>
     </div>
   </div>
@@ -836,48 +836,48 @@ footer {
 <!-- PRICING -->
 <section id="pricing">
   <div class="pricing-inner">
-    <p class="section-label reveal">Planes</p>
-    <h2 class="section-title reveal">Empieza gratis.<br><em>Crece cuando estés lista.</em></h2>
+    <p class="section-label reveal">Pricing</p>
+    <h2 class="section-title reveal">Start free.<br><em>Grow when you're ready.</em></h2>
 
     <div class="pricing-grid reveal">
       <div class="plan">
         <div class="plan-name">Free</div>
-        <div class="plan-price">$0<span>/mes</span></div>
-        <div class="plan-desc">Para empezar a explorar</div>
-        <div class="plan-feature">20 nodos en tu universo</div>
-        <div class="plan-feature">1 canvas infinito</div>
-        <div class="plan-feature">Captura de voz y texto</div>
-        <div class="plan-feature dim">AI dentro de los nodos</div>
-        <div class="plan-feature dim">Canvas ilimitados</div>
-        <div class="plan-feature dim">Integraciones</div>
-        <button class="plan-btn outline">Empezar gratis</button>
+        <div class="plan-price">$0<span>/mo</span></div>
+        <div class="plan-desc">To start exploring</div>
+        <div class="plan-feature">20 nodes in your universe</div>
+        <div class="plan-feature">1 infinite canvas</div>
+        <div class="plan-feature">Voice and text capture</div>
+        <div class="plan-feature dim">AI inside nodes</div>
+        <div class="plan-feature dim">Unlimited canvas</div>
+        <div class="plan-feature dim">Integrations</div>
+        <button class="plan-btn outline" onclick="openTally()">Start free</button>
       </div>
 
       <div class="plan featured">
-        <div class="plan-badge">✦ Más popular</div>
+        <div class="plan-badge">✦ Most popular</div>
         <div class="plan-name">Pro</div>
-        <div class="plan-price">$12<span>/mes</span></div>
-        <div class="plan-desc">Para mentes que viven aquí</div>
-        <div class="plan-feature">Nodos ilimitados</div>
-        <div class="plan-feature">5 canvas infinitos</div>
-        <div class="plan-feature">100 chats con AI / mes</div>
-        <div class="plan-feature">Captura de voz + foto</div>
-        <div class="plan-feature">Conexión a Notion</div>
-        <div class="plan-feature">Export en PDF</div>
-        <button class="plan-btn filled">Acceso anticipado — $8</button>
+        <div class="plan-price">$12<span>/mo</span></div>
+        <div class="plan-desc">For minds that live here</div>
+        <div class="plan-feature">Unlimited nodes</div>
+        <div class="plan-feature">5 infinite canvas</div>
+        <div class="plan-feature">100 AI chats / month</div>
+        <div class="plan-feature">Voice + photo capture</div>
+        <div class="plan-feature">Notion integration</div>
+        <div class="plan-feature">PDF export</div>
+        <button class="plan-btn filled" onclick="openTally()">Early access — $8</button>
       </div>
 
       <div class="plan">
         <div class="plan-name">Mind</div>
-        <div class="plan-price">$29<span>/mes</span></div>
-        <div class="plan-desc">Tu cerebro externo completo</div>
-        <div class="plan-feature">Todo ilimitado</div>
-        <div class="plan-feature">AI sin límites</div>
+        <div class="plan-price">$29<span>/mo</span></div>
+        <div class="plan-desc">Your complete external brain</div>
+        <div class="plan-feature">Everything unlimited</div>
+        <div class="plan-feature">Unlimited AI</div>
         <div class="plan-feature">Notion + Drive + iCloud</div>
-        <div class="plan-feature">API de Constella</div>
-        <div class="plan-feature">Prioridad en soporte</div>
-        <div class="plan-feature">Acceso a nuevas features primero</div>
-        <button class="plan-btn outline">Acceso anticipado</button>
+        <div class="plan-feature">Constella API</div>
+        <div class="plan-feature">Priority support</div>
+        <div class="plan-feature">First access to new features</div>
+        <button class="plan-btn outline" onclick="openTally()">Early access</button>
       </div>
     </div>
   </div>
@@ -887,23 +887,23 @@ footer {
 <section id="waitlist">
   <span class="waitlist-star">✦</span>
   <h2 class="waitlist-title">
-    Nada se pierde<br>
-    <em>nunca más.</em>
+    Nothing is lost<br>
+    <em>ever again.</em>
   </h2>
-  <p class="waitlist-sub">Únete a la lista de espera. Los primeros 100 tienen Pro por $8/mes para siempre.</p>
+  <p class="waitlist-sub">Join the waitlist. The first 100 get Pro for $8/mo forever.</p>
 
   <div class="waitlist-form">
-    <input type="email" class="waitlist-input" placeholder="tu@email.com" id="waitlist-email">
-    <button class="waitlist-btn" onclick="submitWaitlist('waitlist-email', 'waitlist-success')">Quiero mi universo</button>
+    <input type="email" class="waitlist-input" placeholder="your@email.com" id="waitlist-email">
+    <button class="waitlist-btn" onclick="openTally()">Claim my universe</button>
   </div>
-  <p class="success-msg" id="waitlist-success">✦ Ya estás dentro. Serás de los primeros.</p>
-  <p class="waitlist-note">Sin spam. <strong>Precio especial garantizado</strong> para los primeros 100.</p>
+  <p class="success-msg" id="waitlist-success">✦ You're in. You'll be among the first.</p>
+  <p class="waitlist-note">No spam. <strong>Special price guaranteed</strong> for the first 100.</p>
 </section>
 
 <!-- FOOTER -->
 <footer>
   <span>✦ CONSTELLA</span>
-  <span>Tu mente no avisa. Constella siempre está lista.</span>
+  <span>Every great thought deserves to survive.</span>
   <span>© 2025</span>
 </footer>
 
@@ -965,19 +965,9 @@ document.querySelectorAll('.step').forEach((el, i) => {
   el.style.transitionDelay = (i * 0.1) + 's';
 });
 
-// ── WAITLIST SUBMIT
-function submitWaitlist(inputId, successId) {
-  const email = document.getElementById(inputId).value.trim();
-  if (!email || !email.includes('@')) {
-    document.getElementById(inputId).style.borderColor = 'rgba(240,89,176,0.6)';
-    setTimeout(() => document.getElementById(inputId).style.borderColor = '', 1500);
-    return;
-  }
-  document.getElementById(inputId).closest('.hero-form, .waitlist-form').style.display = 'none';
-  const msg = document.getElementById(successId);
-  msg.style.display = 'block';
-  // In production: send to your backend / Mailchimp / ConvertKit
-  console.log('Waitlist email:', email);
+// ── TALLY WAITLIST
+function openTally() {
+  window.open('https://tally.so/r/RG4RYQ', '_blank');
 }
 
 // ── PARALLAX on orbs
